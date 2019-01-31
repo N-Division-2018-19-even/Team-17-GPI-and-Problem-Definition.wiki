@@ -23,3 +23,22 @@
 ### Virtual reality (VR) is an interactive computer-generated experience taking place within a simulated environment. It incorporates mainly auditory and visual feedback, but may also allow other types of sensory feedback like haptic. This immersive environment can be similar to the real world or it can be fantastical. Augmented reality systems may also be considered a form of VR that layers virtual information over a live camera feed into a headset or through a smartphone or tablet device giving the user the ability to view three-dimensional images.[2]
 
 
+![375px-reality_check_esa384313](https://user-images.githubusercontent.com/46936323/52056582-a4130280-2588-11e9-83dc-7b246701914d.jpg)
+## 3  Have you gone through any DIY projects?
+### Yes, we have gone through several DIY projects on the internet. These have given us new ideas to go through our project and implement them. These sites have also given us idea about the tools that can be used for our project.
+        We got to know about the several gaming machine  that can be used in our project.
+## A]Arduino and Raspberry pi
+### Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.[3]
+A Raspberry Pi is a credit card-sized computer originally designed for education, inspired by the 1981 BBC Micro. Creator Eben Upton's goal was to create a low-cost device that would improve programming skills and hardware understanding at the pre-university level. But thanks to its small size and accessible price, it was quickly adopted by tinkerers, makers, and electronics enthusiasts for projects that require more than a basic microcontroller (such as Arduino devices).[3]
+
+Proximity sensor this sensor is a non -physical contact sensor .This works by sending a beam of electromagnetic beams and recives signal in return.  This concept is helpful during gameplay of racing games[3]
+
+## 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details include working principle, constructions, interaction aspects).
+## Arduino
+### An Arduino is actually a microcontroller based kit which can be either used directly by purchasing from the vendor or can be made at home using the components, owing to its open source hardware feature.
+Arduino’s processor basically uses the Harvard architecture where the program code and program data have separate memory. It consists of two memories- Program memory and the data memory.The code is stored in the flash program memory, whereas the data is stored in the data memory. The Atmega328 has 32 KB of flash memory for storing code (of which 0.5 KB is used for the bootloader), 2 KB of SRAM and 1 KB of EEPROM and operates with a clock speed of 16MHz.[4]
+
+
+### MPU6050 has an integrated 3-axis MEMS (Micro Electrical Mechanical Systems) accelerometer and 3-axis MEMS gyroscope. The MPU 6050 is a 6 DOF (Degree of Freedom) or a 6-axis IMU (Inertia Measurement Unit) sensor i.e. it will give 6 values in output. Three values from accelerometer and three from gyroscope. This sensor uses I2C protocol for communication.[4]
+## Working and principle of Accelerometer 
+

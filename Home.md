@@ -53,4 +53,7 @@ Arduino’s processor basically uses the Harvard architecture where the program 
 ## Raspberry pi 
 ### The Raspberry pi is a single computer board with credit card size, that can be used for many tasks that your computer does, like games, word processing, spreadsheets and also to play HD video.The raspberry pi board comprises a program memory (RAM), processor and graphics chip, CPU, GPU, Ethernet port, GPIO pins, Xbee socket, UART, power source connector. And various interfaces for other external devices. raspberry pi board mainly include SD card containing Linux OS, US keyboard, monitor, power supply and video cable.[4]
 
+![raspberry-pi-1](https://user-images.githubusercontent.com/46936323/52056872-75e1f280-2589-11e9-87df-e43ad5411885.jpg)
+## 6.What direct solutions are available for the need statements given for you? List all those solutions with  images and brief description with proper citation.
+### (1)
 

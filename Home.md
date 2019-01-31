@@ -80,3 +80,10 @@
 
 ![1231](https://user-images.githubusercontent.com/46936323/52058504-99a73780-258d-11e9-9d10-d24b62798377.png)
 
+## References:
+### [1] https://www.cycleops.com/virtualtraining/overview
+### [2] https://en.wikipedia.org/wiki/Arcade_game
+      ### https://en.wikipedia.org/wiki/Racing_video_game
+      ### https://en.wikipedia.org/wiki/Virtual_reality
+### [3] https://www.edgefxkits.com/blog/raspberry-pi-technology-with-applications/
+

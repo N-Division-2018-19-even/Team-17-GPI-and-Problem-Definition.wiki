@@ -78,4 +78,5 @@
 
 ## 8.Calculate cost estimation for the existing solution.
 
+![1231](https://user-images.githubusercontent.com/46936323/52058504-99a73780-258d-11e9-9d10-d24b62798377.png)
 

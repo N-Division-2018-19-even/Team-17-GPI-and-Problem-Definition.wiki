@@ -87,3 +87,91 @@
       ### https://en.wikipedia.org/wiki/Virtual_reality
 ### [3] https://www.edgefxkits.com/blog/raspberry-pi-technology-with-applications/
 
+# Problem Definition
+Case study 
+1. Need Statement: “game machine”
+
+2. Designers: 
+
+3. Clients: 
+
+| Questions such as | This question helps the designer to |
+|-------------------|-------------------------------------|
+|1. What should be the size?
+|2. What should be the cost?
+|3. Should it run one or more than one game?| Identify client’s objective
+|4. What should be the time limit?
+|5. Should the machine be rugged in nature?
+|                                                         |
+|6. should it run on power supply or battery ?
+|7.should the machine run only on power supply?| Identify constraints
+|8.should our targeted only the teenager?
+|                                                         |
+|9.should the machine give any notification
+|10.when you steer it should the machine replicate it?|Establish functions
+|11.should display the game played durations?
+
+## Obtain the information through basic survey and customer interaction and arrive at requirements
+
+| Observation and from Lit.Survey | Requirements |
+|---------------------------------|--------------|
+|1. It should show notification.|Should have sensor or vibrating sensor to notify|
+|2.The machine should not for small children|The machine most suitable for above the age 13 years
+|3.Based on the cost of competing products in the market|Cost of the game machine should lie within the range of RS 4000
+|4.The cost of having a power source should be less|Direct power source is much more affordable than a battery
+
+## 1.1 Identify client’s objectives
+|SL No:|Objectives|
+|------|----------|
+|01|It should occupy less space
+|02|It should be durable in nature.
+|03|It should support single player game.
+|04|Machine should be inexpensive.
+
+## 1.2 Prioritize the identified design objectives
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+
+Goals|Entertainment|Affordable|Durable|Score|
+-----|-------------|----------|-------|-----|
+Entertainment|****|1|1|2|
+Affordable|0|****|0|1|
+Durable|1|0|****|1|
+
+Rank the objectives in order of decreasing value of importance and the list is
+
+1. Entertainment
+
+2. Affordable
+
+3. Durable 
+
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
+
+Problem definition version 1.1 
+
+“                                                  ”.
+
+1.3 Identify constraints
+
+1. Machine should cost less than 4000
+
+2. machine should on power supply
+
+3. it should target on teenager age group.
+
+Problem definition version 1.2: 
+
+“                                                ”
+
+1.4 Establish functions 
+
+1. it should give quick response.
+
+2. it should notify start, play and end of the  game.
+
+3.it should display game played duration.
+
+Problem definition version 1.3: 
+
+“

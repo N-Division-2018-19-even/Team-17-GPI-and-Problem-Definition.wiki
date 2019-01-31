@@ -76,5 +76,6 @@
            (3)Ebay
 
 
+## 8.Calculate cost estimation for the existing solution.
 
-![screenshot 2](https://user-images.githubusercontent.com/46936323/52058311-32898300-258d-11e9-81f5-8e6417f7bcf1.png)
+

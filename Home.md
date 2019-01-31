@@ -29,14 +29,14 @@
         We got to know about the several gaming machine  that can be used in our project.
 ## A]Arduino and Raspberry pi
 ### Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.[3]
-A Raspberry Pi is a credit card-sized computer originally designed for education, inspired by the 1981 BBC Micro. Creator Eben Upton's goal was to create a low-cost device that would improve programming skills and hardware understanding at the pre-university level. But thanks to its small size and accessible price, it was quickly adopted by tinkerers, makers, and electronics enthusiasts for projects that require more than a basic microcontroller (such as Arduino devices).[3]
+### A Raspberry Pi is a credit card-sized computer originally designed for education, inspired by the 1981 BBC Micro. Creator Eben Upton's goal was to create a low-cost device that would improve programming skills and hardware understanding at the pre-university level. But thanks to its small size and accessible price, it was quickly adopted by tinkerers, makers, and electronics enthusiasts for projects that require more than a basic microcontroller (such as Arduino devices).[3]
 
-Proximity sensor this sensor is a non -physical contact sensor .This works by sending a beam of electromagnetic beams and recives signal in return.  This concept is helpful during gameplay of racing games[3]
+### Proximity sensor this sensor is a non -physical contact sensor .This works by sending a beam of electromagnetic beams and recives signal in return.  This concept is helpful during gameplay of racing games[3]
 
 ## 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details include working principle, constructions, interaction aspects).
 ## Arduino
 ### An Arduino is actually a microcontroller based kit which can be either used directly by purchasing from the vendor or can be made at home using the components, owing to its open source hardware feature.
-Arduino’s processor basically uses the Harvard architecture where the program code and program data have separate memory. It consists of two memories- Program memory and the data memory.The code is stored in the flash program memory, whereas the data is stored in the data memory. The Atmega328 has 32 KB of flash memory for storing code (of which 0.5 KB is used for the bootloader), 2 KB of SRAM and 1 KB of EEPROM and operates with a clock speed of 16MHz.[4]
+ ### Arduino’s processor basically uses the Harvard architecture where the program code and program data have separate memory. It consists of two memories- Program memory and the data memory.The code is stored in the flash program memory, whereas the data is stored in the data memory. The Atmega328 has 32 KB of flash memory for storing code (of which 0.5 KB is used for the bootloader), 2 KB of SRAM and 1 KB of EEPROM and operates with a clock speed of 16MHz.[4]
 
 
 ### MPU6050 has an integrated 3-axis MEMS (Micro Electrical Mechanical Systems) accelerometer and 3-axis MEMS gyroscope. The MPU 6050 is a 6 DOF (Degree of Freedom) or a 6-axis IMU (Inertia Measurement Unit) sensor i.e. it will give 6 values in output. Three values from accelerometer and three from gyroscope. This sensor uses I2C protocol for communication.[4]
@@ -59,5 +59,22 @@ Arduino’s processor basically uses the Harvard architecture where the program 
 
 ![arcade games](https://user-images.githubusercontent.com/46936323/52056954-bb9ebb00-2589-11e9-84a3-3b0e7885660c.jpg)
 
-This is a  bike and car racing game machine which are in the malls to children for  playing and  enjoy their day
-### (2)
+### This is a  bike and car racing game machine which are in the malls to children for  playing and  enjoy their day
+###  (2)
+
+
+![download 3](https://user-images.githubusercontent.com/46936323/52057112-2bad4100-258a-11e9-89c4-58781b29d622.jpg)
+### These are some physical game machine 
+## 7. Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+       ###  {A} Local market places :
+           (1)Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
+           (2)Tweaklabs : Over exploration lab, KLE Technological University campus, Hubl
+
+           {B} Online market places:
+           (1)Amazon india
+           (2)Flipkart
+           (3)Ebay
+
+
+## 8.Calculate cost estimation for the existing solution.
+

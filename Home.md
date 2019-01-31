@@ -1,1 +1,1 @@
-#
+#Gathering Pertinit information

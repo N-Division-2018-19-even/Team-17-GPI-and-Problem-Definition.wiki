@@ -41,4 +41,9 @@ Arduino’s processor basically uses the Harvard architecture where the program 
 
 ### MPU6050 has an integrated 3-axis MEMS (Micro Electrical Mechanical Systems) accelerometer and 3-axis MEMS gyroscope. The MPU 6050 is a 6 DOF (Degree of Freedom) or a 6-axis IMU (Inertia Measurement Unit) sensor i.e. it will give 6 values in output. Three values from accelerometer and three from gyroscope. This sensor uses I2C protocol for communication.[4]
 ## Working and principle of Accelerometer 
+![121](https://user-images.githubusercontent.com/46936323/52056738-0e2ba780-2589-11e9-99b6-b5f26f0e7d23.png)
+### Accelerometer works on the principle of Piezoelectric effect. whenever we will tilt the sensor the ball is supposed to move in that direction because of Gravitational force. The walls are made of Piezoelectric elements. So, every time ball is touching the wall an electric current will be produced which will be interpreted in the form of values in any 3D space.[4]
+
+## Working of Gyroscope:
+
 

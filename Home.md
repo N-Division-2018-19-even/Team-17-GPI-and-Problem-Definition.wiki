@@ -47,3 +47,10 @@ Arduino’s processor basically uses the Harvard architecture where the program 
 ## Working of Gyroscope:
 
 
+![122](https://user-images.githubusercontent.com/46936323/52056800-39ae9200-2589-11e9-8e1d-2288eca121cb.png)
+### A gyroscope is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting. Because of this, gyroscopes are useful for measuring or maintaining orientation.[4]
+
+## Raspberry pi 
+### The Raspberry pi is a single computer board with credit card size, that can be used for many tasks that your computer does, like games, word processing, spreadsheets and also to play HD video.The raspberry pi board comprises a program memory (RAM), processor and graphics chip, CPU, GPU, Ethernet port, GPIO pins, Xbee socket, UART, power source connector. And various interfaces for other external devices. raspberry pi board mainly include SD card containing Linux OS, US keyboard, monitor, power supply and video cable.[4]
+
+

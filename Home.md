@@ -8,5 +8,9 @@
 ### * VirZOOM is currently compatible with the Samsung gear VR, play station VR,oculus rift and HTC vive headsets 
 ### * The VirZOOM bike has integrated speed and direction sensors.
 ### * Includes an evolving suite of VirZOOM arcade games: Be the car in the race,tank in the battle,the Pegasus in flight...on VirZOOM!
-### *VirZOOM bike controller is completly wireless via bluetooth connectivity,acurataly measures heartrate offers 8 tension control resistance settings,weighs 39 pounds and folds up for easy storage.
-
+### *VirZOOM bike controller is completely wireless via Bluetooth connectivity,accurately measures heart rate offers 8 tension control resistance settings,weighs 39 pounds and folds up for easy storage.
+## What are the existing solutions to the problem?
+### There are various solution existing for the given problem.Earlier people used to lift the load on their backs from one place to another which was time and energy consuming.The existing solutions have reduced human efforts on a large scale.But still work needs to be done to simplify the problem. 
+### Some of the existing solutions are:-
+## Arcade game machine:
+### An arcade game or coin-op is a coin-operated entertainment machine typically installed in public businesses such as restaurants, bars and amusement arcades. Most arcade games are video games, pinball machines, electro-mechanical games, redemption games or merchandisers. While exact dates are debated, the golden age of arcade video games is usually defined as a period beginning sometime in the late 1970s and ending sometime in the mid-1980s. Excluding a brief resurgence in the early 1990s, the arcade industry subsequently declined in the Western hemisphere as competing home video game consoles such as the Sony PlayStation and Microsoft Xbox increased in their graphics and game-play capability and decreased in cost.[2]

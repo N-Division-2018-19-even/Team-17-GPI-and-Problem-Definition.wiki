@@ -26,7 +26,7 @@
 ![375px-reality_check_esa384313](https://user-images.githubusercontent.com/46936323/52056582-a4130280-2588-11e9-83dc-7b246701914d.jpg)
 ## 3  Have you gone through any DIY projects?
 ### Yes, we have gone through several DIY projects on the internet. These have given us new ideas to go through our project and implement them. These sites have also given us idea about the tools that can be used for our project.
-        We got to know about the several gaming machine  that can be used in our project.
+        ### We got to know about the several gaming machine  that can be used in our project.
 ## A]Arduino and Raspberry pi
 ### Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.[3]
 ### A Raspberry Pi is a credit card-sized computer originally designed for education, inspired by the 1981 BBC Micro. Creator Eben Upton's goal was to create a low-cost device that would improve programming skills and hardware understanding at the pre-university level. But thanks to its small size and accessible price, it was quickly adopted by tinkerers, makers, and electronics enthusiasts for projects that require more than a basic microcontroller (such as Arduino devices).[3]
@@ -66,14 +66,14 @@
 ![download 3](https://user-images.githubusercontent.com/46936323/52057112-2bad4100-258a-11e9-89c4-58781b29d622.jpg)
 ### These are some physical game machine 
 ## 7. Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
-       ###  {A} Local market places :
-           (1)Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
-           (2)Tweaklabs : Over exploration lab, KLE Technological University campus, Hubl
+         ## {A} Local market places :
+           ### (1)Eleckzone : Near KLE Technological University, Vidyanagar, Hubli.
+           ### (2)Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli.
 
-           {B} Online market places:
-           (1)Amazon india
-           (2)Flipkart
-           (3)Ebay
+           ## {B} Online market places:
+           ### (1)Amazon india.
+           ### (2)Flipkart.
+           ### (3)Ebay.
 
 
 ## 8.Calculate cost estimation for the existing solution.

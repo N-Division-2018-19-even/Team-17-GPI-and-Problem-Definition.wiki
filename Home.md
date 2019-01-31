@@ -57,3 +57,7 @@ Arduino’s processor basically uses the Harvard architecture where the program 
 ## 6.What direct solutions are available for the need statements given for you? List all those solutions with  images and brief description with proper citation.
 ### (1)
 
+![arcade games](https://user-images.githubusercontent.com/46936323/52056954-bb9ebb00-2589-11e9-84a3-3b0e7885660c.jpg)
+
+This is a  bike and car racing game machine which are in the malls to children for  playing and  enjoy their day
+### (2)

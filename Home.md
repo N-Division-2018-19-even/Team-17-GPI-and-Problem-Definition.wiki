@@ -105,18 +105,18 @@ Case study
 |                                                         |
 |6. should it run on power supply or battery ?
 |7.should the machine run only on power supply?| Identify constraints
-|8.should our targeted only the teenager?
+|8.should our targeted users be only teenagers?
 |                                                         |
-|9.should the machine give any notification
+|9.should the machine give any notification?
 |10.when you steer it should the machine replicate it?|Establish functions
-|11.should display the game played durations?
+|11.should it display the gameplay durations?
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 
 | Observation and from Lit.Survey | Requirements |
 |---------------------------------|--------------|
 |1. It should show notification.|Should have sensor or vibrating sensor to notify|
-|2.The machine should be not for children|The machine most suitable for above the age 13 years
+|2.The machine should not be for children|The machine most suitable for above the age 13 years
 |3.Based on the cost of competing products in the market|Cost of the game machine should lie within the range of RS 4000
 |4.The cost of having a power source should be less|Direct power source is much more affordable than a battery
 
@@ -140,38 +140,36 @@ Durable|1|0|****|1|
 
 Rank the objectives in order of decreasing value of importance and the list is
 
-1. Entertainment
+1 . Entertainment
 
-2. Affordable
+2 . Affordable
 
-3. Durable 
+3 . Durable 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
 
-Problem definition version 1.1 
+Problem definition version 1.1:
 
-“                                                  ”.
+### Design a game machine for teenagers which is durable in nature, which supports only single player interaction and should be compact in size.           
 
 1.3 Identify constraints
 
-1. Machine should cost less than 4000
+1 . Machine should cost less than 4000
 
-2. machine should on power supply
+2 . machine should on power supply
 
-3. it should target on teenager age group.
+3 . it should target on teenager age group.
 
 Problem definition version 1.2: 
-
-“                                                ”
-
+### Design a game machine for teenagers which is durable in nature, supports only single player interaction, compact in size. Cost of machine should not exceed Rs4000 and should run only on Power supply.
 1.4 Establish functions 
 
-1. it should give quick response.
+1 . it should give quick response.
 
-2. it should notify start, play and end of the  game.
+2 . it should notify start, play and end of the  game.
 
-3.it should display game played duration.
+3 .it should display gameplay duration.
 
 Problem definition version 1.3: 
 
-“
+### Design a game machine for teeagers which is durable in nature, Supports only single player interaction, compact in size. Machine should be capable to catch quick responses, it should display the gameplay duration. It should notify the start, play and end of gameplay. Cost of machine should not exceed Rs4000, It should run only on power supply and should be capable to play only open world games.

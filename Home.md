@@ -66,11 +66,11 @@ This is a  bike and car racing game machine which are in the malls to children f
 ![download 3](https://user-images.githubusercontent.com/46936323/52057112-2bad4100-258a-11e9-89c4-58781b29d622.jpg)
  These are some physical game machine 
 ## 7. Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
-         ## {A} Local market places :
+          {A} Local market places :
             (1)Eleckzone : Near KLE Technological University, Vidyanagar, Hubli.
             (2)Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli.
 
-           ## {B} Online market places:
+            {B} Online market places:
               (1)Amazon india.
               (2)Flipkart.
               (3)Ebay.
@@ -82,9 +82,9 @@ This is a  bike and car racing game machine which are in the malls to children f
 
 ## References:
  [1] https://www.cycleops.com/virtualtraining/overview
- [2] https://en.wikipedia.org/wiki/Arcade_game
-     https://en.wikipedia.org/wiki/Racing_video_game
-     https://en.wikipedia.org/wiki/Virtual_reality
+ [2]  *https://en.wikipedia.org/wiki/Arcade_game
+      *https://en.wikipedia.org/wiki/Racing_video_game
+      *https://en.wikipedia.org/wiki/Virtual_reality
 [3] https://www.edgefxkits.com/blog/raspberry-pi-technology-with-applications/
 
 # Problem Definition
@@ -93,7 +93,7 @@ Case study
 
 2. Designers: Vikram O,Sanjay Bhat ,Chethan Gudal,
 
-3. Clients: Manikanth Sir
+3. Clients: Manikanta Pujar
 
 | Questions such as | This question helps the designer to |
 |-------------------|-------------------------------------|

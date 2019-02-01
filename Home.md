@@ -9,10 +9,11 @@ The sources used in the course project are very reliable and verified. we have u
  * VirZOOM virtual reality bike and VirZOOM arcade games included play VR and get fit.
  * VirZOOM is currently compatible with the Samsung gear VR, play station VR,oculus rift and HTC vive headsets 
  * The VirZOOM bike has integrated speed and direction sensors.
-* Includes an evolving suite of VirZOOM arcade games: Be the car in the race,tank in the battle,the Pegasus in flight...on VirZOOM!
- *VirZOOM bike controller is completely wireless via Bluetooth connectivity,accurately measures heart rate offers 8 tension control resistance settings,weighs 39 pounds and folds up for easy storage.
+* Includes an evolving suite of VirZOOM arcade games: Be the car in the race,tank in the battle,the Pegasus in flight on 
+  VirZOOM!
+* VirZOOM bike controller is completely wireless via Bluetooth connectivity,accurately measures heart rate offers 8 tension control resistance settings, weighs 39 pounds and folds up for easy storage.
 ## What are the existing solutions to the problem?
- There are various solution existing for the given problem.Earlier people used to lift the load on their backs from one place to another which was time and energy consuming.The existing solutions have reduced human efforts on a large scale.But still work needs to be done to simplify the problem. 
+ There are various solution existing for the given problem. 
  Some of the existing solutions are:-
   ## 1. Arcade game machine:
  An arcade game or coin-op is a coin-operated entertainment machine typically installed in public businesses such as restaurants, bars and amusement arcades. Most arcade games are video games, pinball machines, electro-mechanical games, redemption games or merchandisers. While exact dates are debated, the golden age of arcade video games is usually defined as a period beginning sometime in the late 1970s and ending sometime in the mid-1980s. Excluding a brief resurgence in the early 1990s, the arcade industry subsequently declined in the Western hemisphere as competing home video game consoles such as the Sony PlayStation and Microsoft Xbox increased in their graphics and game-play capability and decreased in cost.[2]
@@ -109,21 +110,21 @@ Case study
 
 3. Clients: Manikanta Pujar
 
-| Questions such as | This question helps the designer to |
-|-------------------|-------------------------------------|
-|1. What should be the size?
-|2. What should be the cost?
-|3. Should it run one or more than one game?| Identify client’s objective
-|4. What should be the time limit?
-|5. Should the machine be rugged in nature?
+| Questions such as | This question helps the designer to |Answers|
+|-------------------|-------------------------------------|--------|
+|1. What should be the size?|                              |Compact size|
+|2. What type of game is preferred?|                       |Racing or Simulation or Open world|
+|3. Should it run one or more than one game?| Identify client’s objective| One game is sufficient|
+|4. How many players can it support at time?|                            |Single Player|
+|5. Should the machine be rugged in nature?|                 |Yes, as it is kept in a mall|
 |                                                         |
-|6. should it run on power supply or battery ?
-|7.should the machine run only on power supply?| Identify constraints
-|8.should our targeted users be only teenagers?
+|6. should it run on power supply or battery ?|               |Power supply|              
+|7.What should be the cost?| Identify constraints|Less than 4000|
+|8.should our targeted users be only teenagers?|               |13-18 years of children|
 |                                                         |
-|9.should the machine give any notification?
-|10.when you steer it should the machine replicate it?|Establish functions
-|11.should it display the gameplay durations?
+|9.should the machine give any notification?|                  |It should notify start,play,end of gameplay|      
+|10.when you steer it should the machine replicate it?|Establish functions|Yes, It should replicate at a quick speed|
+|11.should it display the gameplay durations?|                    |Yes|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 
@@ -139,8 +140,8 @@ Case study
 |------|----------|
 |01|It should occupy less space
 |02|It should be durable in nature.
-|03|It should support single player game.
-|04|Machine should be inexpensive.
+|03|It should support single player.
+|04|It should Support Open world or simulation or Racing games.
 
 ## 1.2 Prioritize the identified design objectives
 

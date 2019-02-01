@@ -149,8 +149,8 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 Goals|Entertainment|Affordable|Durable|Score|
 -----|-------------|----------|-------|-----|
-Entertainment|****|1|1|2|
-Affordable|0|****|0|1|
+Entertainment|****|1|0|2|
+Affordable|0|****|1|1|
 Durable|1|0|****|1|
 
 Rank the objectives in order of decreasing value of importance and the list is

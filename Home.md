@@ -12,7 +12,7 @@ The sources used in the course project are very reliable and verified. we have u
 ## What are the existing solutions to the problem?
  There are various solution existing for the given problem.Earlier people used to lift the load on their backs from one place to another which was time and energy consuming.The existing solutions have reduced human efforts on a large scale.But still work needs to be done to simplify the problem. 
  Some of the existing solutions are:-
- Arcade game machine:
+  ## 1. Arcade game machine:
  An arcade game or coin-op is a coin-operated entertainment machine typically installed in public businesses such as restaurants, bars and amusement arcades. Most arcade games are video games, pinball machines, electro-mechanical games, redemption games or merchandisers. While exact dates are debated, the golden age of arcade video games is usually defined as a period beginning sometime in the late 1970s and ending sometime in the mid-1980s. Excluding a brief resurgence in the early 1990s, the arcade industry subsequently declined in the Western hemisphere as competing home video game consoles such as the Sony PlayStation and Microsoft Xbox increased in their graphics and game-play capability and decreased in cost.[2]
 ![download](https://user-images.githubusercontent.com/46936323/52056424-37980380-2588-11e9-9715-1358270679c9.jpg)
 ## 2. Racing game machine:
@@ -83,9 +83,11 @@ This is a  bike and car racing game machine which are in the malls to children f
 
 ## References:
  [1] https://www.cycleops.com/virtualtraining/overview
+
  [2]  *https://en.wikipedia.org/wiki/Arcade_game
       *https://en.wikipedia.org/wiki/Racing_video_game
       *https://en.wikipedia.org/wiki/Virtual_reality
+
 [3] https://www.edgefxkits.com/blog/raspberry-pi-technology-with-applications/
 
 # Problem Definition
@@ -141,11 +143,11 @@ Durable|1|0|****|1|
 
 Rank the objectives in order of decreasing value of importance and the list is
 
-1 . Entertainment
+1 . Entertainment.
 
-2 . Affordable
+2 . Affordable.
 
-3 . Durable 
+3 . Durable. 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
 
@@ -155,9 +157,9 @@ Based on the information gathered through interaction with client, initial surve
 
 1.3 Identify constraints
 
-1 . Machine should cost less than 4000
+1 . Machine should cost less than 4000.
 
-2 . machine should on power supply
+2 . machine should run on power supply.
 
 3 . it should target on teenager age group.
 

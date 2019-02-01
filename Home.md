@@ -91,7 +91,7 @@
 Case study 
 1. Need Statement: “game machine”
 
-2. Designers: 
+2. Designers:
 
 3. Clients: 
 
@@ -116,7 +116,7 @@ Case study
 | Observation and from Lit.Survey | Requirements |
 |---------------------------------|--------------|
 |1. It should show notification.|Should have sensor or vibrating sensor to notify|
-|2.The machine should not for small children|The machine most suitable for above the age 13 years
+|2.The machine should be not for children|The machine most suitable for above the age 13 years
 |3.Based on the cost of competing products in the market|Cost of the game machine should lie within the range of RS 4000
 |4.The cost of having a power source should be less|Direct power source is much more affordable than a battery
 

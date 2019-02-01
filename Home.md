@@ -34,6 +34,7 @@ The sources used in the course project are very reliable and verified. we have u
  We got to know about the several gaming machine  that can be used in our project.
 ## A]Arduino and Raspberry pi
  Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.[3]
+
  A Raspberry Pi is a credit card-sized computer originally designed for education, inspired by the 1981 BBC Micro. Creator Eben Upton's goal was to create a low-cost device that would improve programming skills and hardware understanding at the pre-university level. But thanks to its small size and accessible price, it was quickly adopted by tinkerers, makers, and electronics enthusiasts for projects that require more than a basic microcontroller (such as Arduino devices).[3]
 
  Proximity sensor this sensor is a non -physical contact sensor .This works by sending a beam of electromagnetic beams and recives signal in return.  This concept is helpful during gameplay of racing games[3]

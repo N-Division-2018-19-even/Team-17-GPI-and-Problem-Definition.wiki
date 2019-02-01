@@ -161,7 +161,7 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Problem definition version 1.1:
 
-### Design a game machine for teenagers which is durable in nature, which supports only single player interaction and should be compact in size.           
+### Design a game machine which is durable in nature, which supports only single player interaction and should be compact in size,should run one game at a time.           
 
 1.3 Identify constraints
 

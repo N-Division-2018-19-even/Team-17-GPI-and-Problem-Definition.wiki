@@ -91,7 +91,9 @@ This is a  bike and car racing game machine which are in the malls to children f
  [1] https://www.cycleops.com/virtualtraining/overview
 
  [2]  *https://en.wikipedia.org/wiki/Arcade_game
+
       *https://en.wikipedia.org/wiki/Racing_video_game
+
       *https://en.wikipedia.org/wiki/Virtual_reality
 
 [3] https://www.edgefxkits.com/blog/raspberry-pi-technology-with-applications/

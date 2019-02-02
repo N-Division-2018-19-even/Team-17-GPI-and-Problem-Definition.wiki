@@ -116,7 +116,7 @@ Case study
 |2. What type of game is preferred?|                       |Racing or Simulation or Open world|
 |3. Should it run one or more than one game?| Identify client’s objective| One game is sufficient|
 |4. How many players can it support at time?|                            |Single Player|
-|5. Should the machine be rugged in nature?|                 |Yes, as it is kept in a mall|
+|5. On a scale of 1-10 how entertaining should the machine be?|                 |8-10|
 |                                                         |
 |6. should it run on power supply or battery ?|               |Power supply|              
 |7.What should be the cost?| Identify constraints|Less than 4000|
@@ -140,46 +140,47 @@ Case study
 |------|----------|
 |01|It should occupy less space
 |02|It should be durable in nature.
-|03|It should support single player.
-|04|It should Support Open world or simulation or Racing games.
+|03|It should support only single player.
+|04|The machine should be entertaining for users.
 
 ## 1.2 Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-Goals|Entertainment|Affordable|Durable|Score|
+Goals | Compact Size|Entertainment | Single Player| Score|
 -----|-------------|----------|-------|-----|
-Entertainment|****|1|0|2|
-Affordable|0|****|1|1|
-Durable|1|0|****|1|
+Compact Size|****|0|0|0
+Entertainment|1|****|1|2|
+Single Player|1|0|****|1|
 
 Rank the objectives in order of decreasing value of importance and the list is
 
 1 . Entertainment.
 
-2 . Affordable.
+2 . Single Player.
 
-3 . Durable. 
+3 . Compact size. 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
 
 ## Problem definition version 1.1:
 
-### Design a game machine which is durable in nature, which supports only single player interaction and should be compact in size,should run one game at a time.           
+### Design a game machine which is compact, durable in nature, interactive with user, supports only single player interaction and should at least be 8-9 on a scale of 10.          
 
 1.3 Identify constraints
 
 1 . Machine should cost less than 4000.
 
-2 . machine should run on power supply.
+2 . The sensitivity of the responses of the controller should be high with respect to user's interaction.
 
-3 . it should target on teenager age group.
+3 . it should target on age of 13+ users.
 
 ## Problem definition version 1.2: 
-### Design a game machine for teenagers which is durable in nature, supports only single player interaction, compact in size. Cost of machine should not exceed Rs4000 and should run only on Power supply.
+### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction.
+
 1.4 Establish functions 
 
-1 . it should give quick response.
+1 . When the user steers the machine should replicate it in the game.
 
 2 . it should notify start, play and end of the  game.
 
@@ -187,4 +188,4 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Problem definition version 1.3: 
 
-### Design a game machine for teeagers which is durable in nature, Supports only single player interaction, compact in size. Machine should be capable to catch quick responses, it should display the gameplay duration. It should notify the start, play and end of gameplay. Cost of machine should not exceed Rs4000, It should run only on power supply and should be capable to play only open world games.
+### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction. The machine should be designed in a such a way that when the user steers the game should replicate it, should notify start, play and end of the  game and should also display gameplay duration. 

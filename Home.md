@@ -165,7 +165,7 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Problem definition version 1.1:
 
-### Design a game machine which is compact, durable in nature, interactive with user, supports only single player interaction and should at least be 8-9 on a scale of 10.          
+### Design a game machine which is compact, durable in nature, interactive with user, supports only single player interaction and the entertainment should at least be 8-9 on a scale of 10..          
 
 1.3 Identify constraints
 
@@ -176,7 +176,7 @@ Based on the information gathered through interaction with client, initial surve
 3 . it should target on age of 13+ users.
 
 ## Problem definition version 1.2: 
-### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction.
+### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and the entertainment should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction.
 
 1.4 Establish functions 
 
@@ -188,4 +188,4 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Problem definition version 1.3: 
 
-### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction. The machine should be designed in a such a way that when the user steers the game should replicate it, should notify start, play and end of the  game and should also display gameplay duration. 
+### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and the entertainment should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction. The machine should be designed in a such a way that when the user steers the game should replicate it, should notify start, play and end of the  game and should also display gameplay duration. 

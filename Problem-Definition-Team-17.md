@@ -75,7 +75,7 @@ Based on the information gathered through interaction with client, initial surve
 
 2 . The sensitivity of the responses of the controller should be high with respect to user's interaction.
 
-3 . Machine should not occupy more than .....
+3 . Machine should not occupy more than 2 ft x 1 ft/2 ft x 2 ft. 
 
 4 .Machine should have atleast 3 level. 
 

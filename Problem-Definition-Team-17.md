@@ -1,6 +1,6 @@
 # Problem Definition
 Case study 
-1. Need Statement: “game machine”
+1. Need Statement: Game Machine
 
 2. Designers: Vikram O,Sanjay Bhat ,Chethan Gudal,
 

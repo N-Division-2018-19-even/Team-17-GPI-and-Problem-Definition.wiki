@@ -8,7 +8,7 @@ Case study
 
 | Questions such as | This question helps the designer to |Answers|
 |-------------------|-------------------------------------|--------|
-|1. What should be the cost?|                              |less than 4000 |
+|1. What should be the cost?|                              |less than 5000 |
 |2. what type of game machine is preferred?|                       |A mechatronics system which involves user interaction and user friendly|
 |3. How should the machine look?| Identify client’s objective| The machine should be aesthetically pleasing |
 |4. How many players can it support at time?|                            |Single Player|
@@ -71,7 +71,7 @@ Based on the information gathered through interaction with client, initial surve
 
 1.3 Identify constraints
 
-1 . Machine should cost less than 4000.
+1 . Machine should cost less than 5000 rupees.
 
 2 . The sensitivity of the responses of the controller should be high with respect to user's interaction.
 
@@ -80,8 +80,8 @@ Based on the information gathered through interaction with client, initial surve
 4 .Machine should have atleast 3 level. 
 
 ## Problem definition version 1.2: 
-### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and the entertainment should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction.
-
+### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000
+rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be … ,for making it more enjoyable there must be atleast 3 levels. The machine must be affordable.   
 1.4 Establish functions 
 
 1 . When the user flip the machine should replicate it in the game.
@@ -89,8 +89,10 @@ Based on the information gathered through interaction with client, initial surve
 2 . It should notify start, play and end of the  game.
 
 3 .It should display game play duration.
-4 . It should store the user's a game play records. 
+
+4 . It should store the user's game play records. 
 
 ## Problem definition version 1.3: 
 
-### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and the entertainment should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction. The machine should be designed in a such a way that when the user steers the game should replicate it, should notify start, play and end of the  game and should also display game play duration. 
+### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000
+rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be … ,for making it more enjoyable there must be atleast 3 levels.The machine must be partly gesture based to make it more user friendly ,it must be able to notify the start ,play and end of the play, the play duration must be displayed . It should store the user's play records.The machine must be affordable.  

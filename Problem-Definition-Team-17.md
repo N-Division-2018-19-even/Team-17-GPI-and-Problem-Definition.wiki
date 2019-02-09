@@ -46,9 +46,9 @@ Case study
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-|Goals | aesthetically pleasing|Entertainment | User friendly|Cost efficient| Score|
+|Goals | Aesthetically Pleasing|Entertainment | User friendly|Cost efficient| Score|
 |-----|-------------|----------|-------|-----|--|
-|aesthetically pleasing|****|0|0|1|1|
+|Aesthetically Pleasing|****|0|0|1|1|
 |Entertainment|0|****|1|1|2|
 |User friendly|0|0|****|1|1|
 |Cost efficient|0|1|1|****|2|  

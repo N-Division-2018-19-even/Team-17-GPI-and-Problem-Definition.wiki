@@ -37,22 +37,20 @@ Case study
 ## 1.1 Identify client’s objectives
 |SL No:|Objectives|
 |------|----------|
-
-|01|It should be durable in nature.
-|02|Machine should be affordable (low maintenance cost and low installation cost).
-|03|The machine should be entertaining for users.
-|04|The machine should be user friendly. 
-|05|Machine should be aesthetically pleasing.
+|01|It should be durable in nature.|
+|02|Machine should be affordable (low maintenance cost and low installation cost).|
+|03|The machine should be entertaining for users.|
+|04|The machine should be user friendly.|
+|05|Machine should be aesthetically pleasing.|
 ## 1.2 Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
-
-Goals | aesthetically pleasing|Entertainment | User friendly|Cost efficient| Score|
------|-------------|----------|-------|-----|
-aesthetically pleasing|****|0|0|0
-Entertainment|1|****|1|2|
-User friendly|1|0|****|1|
-Cost efficient| | |  
+|Goals | aesthetically pleasing|Entertainment | User friendly|Cost efficient| Score|
+|-----|-------------|----------|-------|-----|--|
+|aesthetically pleasing|****|0|0|1|1|
+|Entertainment|0|****|1|1|2|
+|User friendly|0|0|****|1|1|
+|Cost efficient|0|1|1|****|2|  
 
 Rank the objectives in order of decreasing value of importance and the list is
 

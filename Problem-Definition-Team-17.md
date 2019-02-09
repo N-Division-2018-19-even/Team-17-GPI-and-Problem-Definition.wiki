@@ -60,6 +60,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 2 . Cost efficient.
 
 3 . User friendly. 
+
 4. Aesthetically Pleasing.
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
@@ -75,6 +76,7 @@ Based on the information gathered through interaction with client, initial surve
 2 . The sensitivity of the responses of the controller should be high with respect to user's interaction.
 
 3 . Machine should not occupy more than .....
+
 4 .Machine should have atleast 3 level. 
 
 ## Problem definition version 1.2: 

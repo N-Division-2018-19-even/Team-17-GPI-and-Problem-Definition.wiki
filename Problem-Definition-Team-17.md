@@ -57,9 +57,10 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 1 . Entertainment.
 
-2 . Single Player.
+2 . Cost efficient.
 
-3 . Compact size. 
+3 . User friendly. 
+4. Aesthetically Pleasing.
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
 

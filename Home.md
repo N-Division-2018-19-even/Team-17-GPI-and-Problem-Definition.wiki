@@ -112,19 +112,21 @@ Case study
 
 | Questions such as | This question helps the designer to |Answers|
 |-------------------|-------------------------------------|--------|
-|1. What should be the size?|                              |Compact size|
-|2. What type of game is preferred?|                       |Racing or Simulation or Open world|
-|3. Should it run one or more than one game?| Identify client’s objective| One game is sufficient|
+|1. What should be the cost?|                              |less tan 4000 |
+|2. what type of game machine is preferred?|                       |A mechatronics system which involves user interaction and user friendly|
+|3. How should the machine look?| Identify client’s objective| The machine should be aesthetically pleasing |
 |4. How many players can it support at time?|                            |Single Player|
 |5. On a scale of 1-10 how entertaining should the machine be?|                 |8-10|
 |                                                         |
 |6. should it run on power supply or battery ?|               |Power supply|              
-|7.What should be the cost?| Identify constraints|Less than 4000|
-|8.should our targeted users be only teenagers?|               |13-18 years of children|
+|7.what should be the maximum weight of the machine?| Identify constraints|less than 800 gram|
+|8.What should be the size?|               ||
+|9.how many level should the game have?|              |at least 3 levels| 
 |                                                         |
-|9.should the machine give any notification?|                  |It should notify start,play,end of gameplay|      
-|10.when you steer it should the machine replicate it?|Establish functions|Yes, It should replicate at a quick speed|
-|11.should it display the gameplay durations?|                    |Yes|
+|10.should the machine give any notification?|                  |It should notify start,play,end of gameplay|      
+|11.when you flip it, should the machine replicate it?|Establish functions|Yes, It should replicate at a quick speed|
+|12.should it display the game play duration?|                    |Yes|
+|13.Should the store user's record?|                | Yes|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 
@@ -173,7 +175,7 @@ Based on the information gathered through interaction with client, initial surve
 
 2 . The sensitivity of the responses of the controller should be high with respect to user's interaction.
 
-3 . it should target on age of 13+ users.
+3 . it should target on any age of  users.
 
 ## Problem definition version 1.2: 
 ### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and the entertainment should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction.
@@ -184,8 +186,8 @@ Based on the information gathered through interaction with client, initial surve
 
 2 . it should notify start, play and end of the  game.
 
-3 .it should display gameplay duration.
+3 .it should display game play duration.
 
 ## Problem definition version 1.3: 
 
-### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and the entertainment should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction. The machine should be designed in a such a way that when the user steers the game should replicate it, should notify start, play and end of the  game and should also display gameplay duration. 
+### Design a game machine for people of age group 13 years and above. The machine should be compact, durable in nature, interactive with user, supports only single player interaction and the entertainment should at least be 8-9 on a scale of 10. The cost of machine should not exceed Rs 4000. The machine's controlling should have high sensitivity with respect to user's interaction. The machine should be designed in a such a way that when the user steers the game should replicate it, should notify start, play and end of the  game and should also display game play duration. 

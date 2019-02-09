@@ -8,7 +8,7 @@ Case study
 
 | Questions such as | This question helps the designer to |Answers|
 |-------------------|-------------------------------------|--------|
-|1. What should be the cost?|                              |less tan 4000 |
+|1. What should be the cost?|                              |less than 4000 |
 |2. what type of game machine is preferred?|                       |A mechatronics system which involves user interaction and user friendly|
 |3. How should the machine look?| Identify client’s objective| The machine should be aesthetically pleasing |
 |4. How many players can it support at time?|                            |Single Player|
@@ -67,7 +67,7 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Problem definition version 1.1:
 
-### Design a game machine which is compact, durable in nature, interactive with user, supports only single player interaction and the entertainment should at least be 8-9 on a scale of 10..          
+### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users.         
 
 1.3 Identify constraints
 

@@ -45,6 +45,7 @@ Case study
 ## 1.2 Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+
 |Goals | aesthetically pleasing|Entertainment | User friendly|Cost efficient| Score|
 |-----|-------------|----------|-------|-----|--|
 |aesthetically pleasing|****|0|0|1|1|

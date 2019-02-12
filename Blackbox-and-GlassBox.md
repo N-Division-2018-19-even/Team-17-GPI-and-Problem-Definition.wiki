@@ -4,3 +4,42 @@
 # BLACK BOX
 
 ![screenshot 3](https://user-images.githubusercontent.com/46936323/52531422-64dc7280-2d3b-11e9-8951-e1febba0491a.png)
+
+Game Machine:
+
+Functions:
+
+1.  Sensing and Data-Input
+
+2.  Movement of shaft
+
+3.  Notifications
+## Function 1:
+|           | **Sensing and Data-Input** |                                             |
+|-----------|----------------------------|---------------------------------------------|
+| **Steps** | **User Actions**           | **System Behavior**                         |
+| 1         | Enter name                 | Storage of Name                             |
+| 2         |                            | Beginning of game (Notification)            |
+| 3         |                            | Activation of scoreboard                    |
+| 4         |                            | Increment of Score                          |
+| 5         |                            | Storage of play records                     |
+| 6         |                            | Display of play duration (Notification)     |
+| 7         |                            | End of game                                 |
+
+## Function 2:
+|           | **Movement of Shaft**      |                                             |
+|-----------|----------------------------|---------------------------------------------|
+| **Steps** | **User Actions**           | **System Behavior**                         |
+| 1         | Gesture Control            | Mechanical Movement of shafts               |
+| 2         |                            | Hitting the Ball                            |
+| 3         |                            | Increment in Score when hit by the shafts   |
+
+## Function 3:
+|           | **Notifications**          |                                             |
+|-----------|----------------------------|---------------------------------------------|
+| **Steps** | **User Actions**           | **System Behavior**                         |
+| 1         |                            | Production of light for ‘t’ seconds of time |
+| 2         |                            | Production of sound for ‘t’ seconds of time |
+| 3         |                            | Display of name                             |
+| 4         |                            | Display of score                            |
+| 5         |                            | Display of play duration                    |

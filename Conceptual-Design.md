@@ -53,3 +53,11 @@
 ## Glass Box
 
 ![glass box](https://user-images.githubusercontent.com/46936323/52699536-f6e2b600-2f9b-11e9-83f5-9467072600ea.png)
+
+## Morphological Chart
+| Function              | Mean 1            | Mean 2       | Mean 3        | Mean 4                            |
+|-----------------------|-------------------|--------------|---------------|-----------------------------------|
+| Sensing               | IR sensor         | Touch sensor | Normal sensor | Proximity sensor                  |
+| Control and mechanism | Gesture mechanism | Joy stick    | Using app     | Hand mechanism (manual mechanism) |
+| Notification          | Led and beeper    | Vibration    | Sound         | Display                           |
+

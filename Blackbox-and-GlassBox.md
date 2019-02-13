@@ -44,7 +44,10 @@
 | 4         |                            | Display of score                            |
 | 5         |                            | Display of play duration                    |
 
+## Functional tree
+
+![screenshot 11](https://user-images.githubusercontent.com/46936323/52691162-f0e1da80-2f85-11e9-981c-07791394a03c.png)
+
 
 ## Glass Box
 ![screenshot 10 1](https://user-images.githubusercontent.com/46936323/52687987-38fb0000-2f7a-11e9-9f09-b90d80fc4c44.png)
-

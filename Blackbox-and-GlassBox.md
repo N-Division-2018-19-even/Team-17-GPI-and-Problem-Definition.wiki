@@ -43,3 +43,8 @@
 | 3         |                            | Display of name                             |
 | 4         |                            | Display of score                            |
 | 5         |                            | Display of play duration                    |
+
+
+## Glass Box
+![screenshot 10 1](https://user-images.githubusercontent.com/46936323/52687987-38fb0000-2f7a-11e9-9f09-b90d80fc4c44.png)
+

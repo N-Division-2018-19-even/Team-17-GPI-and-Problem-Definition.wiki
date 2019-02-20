@@ -79,6 +79,16 @@ The best concept selected is Design Idea 1.
 | 2.    | Mechanism    |
 | 3.    | Notification |
 
+Identify interactions between sub systems
+What All interactions to be considered:
+1.	Material Interactions: Shafts and bumpers are used to hit the ball.
+
+2.	Energy Interactions: mechanical energy that is used in hitting the ball and electrical energy that drives it.
+
+3.	Data Interactions: information like storing if user data and gesture control to hit the ball.
+4.	Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the sub systems.
+
+
 ## **System interaction details table**
 
 ## Subsystem 1

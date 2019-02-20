@@ -61,3 +61,7 @@
 | Control and mechanism | Gesture mechanism | Joy stick    | Using app     | Hand mechanism (manual mechanism) |
 | Notification          | Led and beeper    | Vibration    | Sound         | Display                           |
 
+## Design 1
+![img_20190220_143344](https://user-images.githubusercontent.com/46936323/53087102-658bba80-352c-11e9-89a2-2f0df25d060d.jpg)
+
+

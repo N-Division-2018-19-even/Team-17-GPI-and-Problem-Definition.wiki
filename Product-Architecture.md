@@ -25,6 +25,46 @@ PUGH CHART:
 
 The best concept selected is Design Idea 1.
 
+# Justification
+## Concept 1
+
+| Objectives             | Score Given | Justification                                                  |
+|------------------------|-------------|----------------------------------------------------------------|
+| Entertainment          | \++         | Due to gesture control this system will be more entertaining   |
+| Cost Efficiency        | \+          | The components cost less than the Datum.                       |
+| Durability             | \-          | Components are fragile compared to Datum                       |
+| User Friendly          | \+          | Uses simple gestures compared to joystick in datum.            |
+| Aesthetically Pleasing | \++         | It has curved structures which is more aesthetically pleasing. |
+
+## Concept 2
+| Objectives             | Score Given | Justification                                                  |
+|------------------------|-------------|----------------------------------------------------------------|
+| Entertainment          | Datum       | Datum                                                          |
+| Cost Efficiency        | Datum       | Datum                                                          |
+| Durability             | Datum       | Datum                                                          |
+| User Friendly          | Datum       | Datum                                                          |
+| Aesthetically Pleasing | Datum       | Datum                                                          |
+
+## Concept 3
+
+| Objectives             | Score Given | Justification                                                     |
+|------------------------|-------------|-------------------------------------------------------------------|
+| Entertainment          | \+          | Uses app which is less entertaining than Datum                    |
+| Cost Efficiency        | \-          | The components cost more than the Datum.                          |
+| Durability             | \--         | Components are fragile compared to Datum                          |
+| User Friendly          | \+          | Uses app which is more user friendly than joystick in Datum.      |
+| Aesthetically Pleasing | \-          | Plain structures which is less aesthetically pleasing than datum. |
+
+## Concept 4
+
+| Objectives             | Score Given | Justification                                                                   |
+|------------------------|-------------|---------------------------------------------------------------------------------|
+| Entertainment          | \+          | Uses hand or rope mechanism which is less entertaining than datum.              |
+| Cost Efficiency        | \-          | The components costs more than the Datum.                                       |
+| Durability             | \--         | Components are fragile compared to Datum.                                       |
+| User Friendly          | \+          | Uses Rope or hand mechanism which is more user friendly than joystick in Datum. |
+| Aesthetically Pleasing | \--         | Plain structures which is less aesthetically pleasing than datum.               |
+
 
 
 

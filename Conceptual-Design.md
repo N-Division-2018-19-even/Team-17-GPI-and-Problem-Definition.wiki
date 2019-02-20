@@ -57,7 +57,7 @@
 ## Morphological Chart
 | Function              | Mean 1            | Mean 2       | Mean 3        | Mean 4                            |
 |-----------------------|-------------------|--------------|---------------|-----------------------------------|
-| Sensing               | Touch sensor         |  IR sensor | Normal sensor | Proximity sensor                  |
+| coding & Sensing               | Touch sensor         |  IR sensor | Normal sensor | Proximity sensor                  |
 | Control and mechanism | Gesture mechanism | Joy stick    | Using app     | Hand mechanism (manual mechanism) |
 | Notification          | Led and beeper    | Vibration    | Sound         | Display                           |
 

@@ -101,6 +101,8 @@ What All interactions to be considered:
 | Material interaction | 0           | 0           |
 | Spatial interaction  | 0           | 0           |
 
+ Justification:There is no 
+
 ## Subsystem 2
 
 | Interaction          | Subsystem 1 | Subsystem 3 |

@@ -24,6 +24,10 @@ PUGH CHART:
 
 
 The best concept selected is Design Idea 1.
+## Design 1
+
+![img_20190220_143344](https://user-images.githubusercontent.com/46936323/53087102-658bba80-352c-11e9-89a2-2f0df25d060d.jpg)
+
 
 # Justification
 ## Concept 1
@@ -65,9 +69,6 @@ The best concept selected is Design Idea 1.
 | User Friendly          | \+          | Uses Rope or hand mechanism which is more user friendly than joystick in Datum. |
 | Aesthetically Pleasing | \--         | Plain structures which is less aesthetically pleasing than datum.              
 
-## Selected concept
-
-![img_20190220_143344](https://user-images.githubusercontent.com/46936323/53086480-358fe780-352b-11e9-928d-989eda311904.jpg)
 
 
 ## Step-1: Creation of functional Structure

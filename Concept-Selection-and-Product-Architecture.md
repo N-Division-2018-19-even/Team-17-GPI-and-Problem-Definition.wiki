@@ -75,7 +75,7 @@ The best concept selected is Design Idea 1.
 
 ### Associated functions and sub-systems
 
-![screenshot 18](https://user-images.githubusercontent.com/46936323/53084481-f1024d00-3526-11e9-9690-02f165542bfd.png)
+![screenshot 4](https://user-images.githubusercontent.com/46936323/53086489-3c1e5f00-352b-11e9-894b-41a24880fe89.png)
 
 
 

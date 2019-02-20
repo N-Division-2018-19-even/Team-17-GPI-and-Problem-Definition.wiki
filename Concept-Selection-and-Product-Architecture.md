@@ -63,10 +63,11 @@ The best concept selected is Design Idea 1.
 | Cost Efficiency        | \-          | The components costs more than the Datum.                                       |
 | Durability             | \--         | Components are fragile compared to Datum.                                       |
 | User Friendly          | \+          | Uses Rope or hand mechanism which is more user friendly than joystick in Datum. |
-| Aesthetically Pleasing | \--         | Plain structures which is less aesthetically pleasing than datum.               |
+| Aesthetically Pleasing | \--         | Plain structures which is less aesthetically pleasing than datum.              
 
+## Selected concept
 
-
+![img_20190220_143344](https://user-images.githubusercontent.com/46936323/53080336-72091680-351e-11e9-91c8-cd4da6b1358a.jpg)
 
 ## Step-1: Creation of functional Structure
 ![screenshot 12](https://user-images.githubusercontent.com/46936323/52816031-43c2ab80-30c6-11e9-8669-42749b0ba0a7.png)

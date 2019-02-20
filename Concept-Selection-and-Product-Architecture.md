@@ -118,6 +118,7 @@ What All interactions to be considered:
 | Material interaction | 0           | 1           |
 | Spatial interaction  | 0           | 1           |
 
-
+## Functional tree V/s Hierarchy Components
+ 
 
 

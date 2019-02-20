@@ -123,6 +123,5 @@ What All interactions to be considered:
 
 ## Functional tree V/s Hierarchy Components
  
-![screenshot 17](https://user-images.githubusercontent.com/46936323/53079571-bf848400-351c-11e9-8d9a-20f80292f5b7.png)
-
+![screenshot 19](https://user-images.githubusercontent.com/46936323/53084941-dc728480-3527-11e9-8436-6d4ce7c51183.png)
 

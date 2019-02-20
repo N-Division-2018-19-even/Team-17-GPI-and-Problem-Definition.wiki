@@ -73,5 +73,41 @@ The best concept selected is Design Idea 1.
 ### Associated functions and sub-systems
 ![screenshot 15](https://user-images.githubusercontent.com/46936323/52816146-ac118d00-30c6-11e9-89a8-9d49e36c3779.png)
 
+| SL.No | Subsystem    |
+|-------|--------------|
+| 1.    | Coding       |
+| 2.    | Mechanism    |
+| 3.    | Notification |
+
+## **System interaction details table**
+
+## Subsystem 1
+
+| Interaction          | Subsystem 2 | Subsystem 3 |
+|----------------------|-------------|-------------|
+| Data interaction     | 0           | 1           |
+| Energy interaction   | 1           | 1           |
+| Material interaction | 0           | 0           |
+| Spatial interaction  | 0           | 0           |
+
+## Subsystem 2
+
+| Interaction          | Subsystem 1 | Subsystem 3 |
+|----------------------|-------------|-------------|
+| Data interaction     | 0           | 1           |
+| Energy interaction   | 1           | 1           |
+| Material interaction | 0           | 1           |
+| Spatial interaction  | 0           | 1           |
+
+## Subsystem 3
+
+| Interaction          | Subsystem 1 | Subsystem 2 |
+|----------------------|-------------|-------------|
+| Data interaction     | 1           | 1           |
+| Energy interaction   | 1           | 1           |
+| Material interaction | 0           | 1           |
+| Spatial interaction  | 0           | 1           |
+
+
 
 

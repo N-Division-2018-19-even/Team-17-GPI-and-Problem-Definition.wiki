@@ -67,7 +67,7 @@ The best concept selected is Design Idea 1.
 
 ## Selected concept
 
-![img_20190220_143344](https://user-images.githubusercontent.com/46936323/53085018-01ff8e00-3528-11e9-95ae-23e822ac7466.jpg)
+![img_20190220_143344](https://user-images.githubusercontent.com/46936323/53086480-358fe780-352b-11e9-928d-989eda311904.jpg)
 
 
 ## Step-1: Creation of functional Structure

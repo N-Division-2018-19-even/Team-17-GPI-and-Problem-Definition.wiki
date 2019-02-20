@@ -71,7 +71,8 @@ The best concept selected is Design Idea 1.
 
 
 ## Step-1: Creation of functional Structure
-![screenshot 12](https://user-images.githubusercontent.com/46936323/52816031-43c2ab80-30c6-11e9-8669-42749b0ba0a7.png)
+![screenshot 3](https://user-images.githubusercontent.com/46936323/53085701-7555cf80-3529-11e9-8636-3a7419462415.png)
+
 ### Associated functions and sub-systems
 
 ![screenshot 18](https://user-images.githubusercontent.com/46936323/53084481-f1024d00-3526-11e9-9690-02f165542bfd.png)

@@ -30,3 +30,6 @@ Functionality Test
 |--|--|--|--|
 |1.Rotation Motor|The motor must be stable and rotating in desired direction|The motor is stable and rotating in desired direction|Pass|
 |2.Hitting ball|The structure must be stable and hitting the ball properly|The structure is stable and hitting the ball properly|Pass|
+
+![WhatsApp Image 2019-04-17 at 14 04 34 - Copy](https://user-images.githubusercontent.com/46936323/56917247-a37eff00-6ad8-11e9-9936-9b20ca2212b2.jpeg)
+![WhatsApp Image 2019-04-17 at 14 05 01 - Copy](https://user-images.githubusercontent.com/46936323/56917250-a37eff00-6ad8-11e9-82f4-7f0bc825376d.jpeg)

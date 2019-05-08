@@ -1,4 +1,4 @@
-## Subsystem name:
+## Subsystem name:Flips
 #
 # Fabrication
 
@@ -8,13 +8,13 @@
 
 * The servo motor is fixed with 10 mm of acrylic sheet as flips at other end of pinball game machine.
 
-* And it is controlled by Bluetooth through APP
+* And it is controlled by Bluetooth through APP by buttons or by accelerometer also.
 
 * For shooting purpose we used De soldering pump as shooting mechanism. 
  
 # Interaction detail accepts
 
-* As we placed 2 servo motor,it is controlled by Bluetooth through APP and here the player will give command to the flips to hit the ball .If player press left upward the left servo motor will move 90 degree to hit the ball and as same of right side servo motor.In that we provided stop watch as it ends the game machine is fully shutdown.And for shooting  purpose we used De soldering pump as shooting mechanism. it shoot the ball at greater force to the ball.
+* As we placed 2 servo motor,it is controlled by Bluetooth through APP by buttons or accelerometer and here the player will give command to the flips to hit the ball .If player press left upward the left servo motor will move 90 degree to hit the ball and as same of right side servo motor.In that we provided stop watch as it ends the game machine is fully shutdown.And for shooting  purpose we used De soldering pump as shooting mechanism. it shoots the ball at greater force.
 
 #NO PROGRAM IS USED  
   

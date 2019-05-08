@@ -4,7 +4,9 @@
 
 * We choose wooden plywood of 65 cm x 75 cm as of base of our pinball game machine.
 
-* And we kept 2 DC motor of 60 rpm by making hole in plywood.
+* And we kept 1 DC motor of 60 rpm by making hole in plywood.
+
+* And we kept 1 DC motor of 30 rpm by making hole in plywood.
 
 * We placed 1 DC motor of 200 rpm by making a hole in plywood.
 
@@ -16,7 +18,7 @@
 
 * The inclined shaped acrylic sheet is fixed to plywood as it is for aesthetically pleasing.
 
-* And 2 of 10 mm acrylic sheet is placed on DC motor to hit the ball when it is rotating.
+* And 2 of 10 mm acrylic sheet is placed on DC motors to hit the ball when it is rotating.
 
 * 1 Nylon pipe of 6mm is placed on 200 rpm motor to hit ball when it is rotating.
 

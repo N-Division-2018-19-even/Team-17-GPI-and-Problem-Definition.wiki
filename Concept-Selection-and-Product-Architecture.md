@@ -72,10 +72,15 @@ The best concept selected is Design Idea 1.
 
 
 ## Step-1: Creation of functional Structure
+![Screenshot (37)](https://user-images.githubusercontent.com/46936323/57353349-ccad2880-7185-11e9-8e77-3ec1108ff3a8.png)
+ 
+
 
 
 ### Associated functions and sub-systems
 
+
+![Screenshot (38)](https://user-images.githubusercontent.com/46936323/57353359-d3d43680-7185-11e9-9c4f-364f3db4613c.png)
 
 
 | SL.No | Subsystem    |
@@ -123,5 +128,5 @@ What All interactions to be considered:
 | Spatial interaction  | 0           | 1           |
 
 ## Functional tree V/s Hierarchy Components
- 
+ ![Screenshot (39)](https://user-images.githubusercontent.com/46936323/57353363-d6cf2700-7185-11e9-909b-bb8895b4539c.png)
 

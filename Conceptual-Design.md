@@ -18,13 +18,11 @@
 |           | **Sensing and Data-Input** |                                             |
 |-----------|----------------------------|---------------------------------------------|
 | **Steps** | **User Actions**           | **System Behavior**                         |
-| 1         | Enter name                 | Storage of Name                             |
+| 1         |          Starts game by shooting      |                             |
 | 2         |                            | Beginning of game (Notification)            |
-| 3         |                            | Activation of scoreboard                    |
-| 4         |                            | Increment of Score                          |
-| 5         |                            | Storage of play records                     |
-| 6         |                            | Display of play duration (Notification)     |
-| 7         |                            | End of game                                 |
+| 3         |                            | Increment of Score                          |
+| 4         |                            | Display of play score (Notification)     |
+| 5         |                            | End of game                                 |
 
 ## Function 2:
 |           | **Movement of Shaft**      |                                             |

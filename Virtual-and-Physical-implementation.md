@@ -18,4 +18,3 @@
 ### System 
 ![Screenshot (31)](https://user-images.githubusercontent.com/46936323/56506821-33eb9b80-653d-11e9-8ed7-c783984c8578.png)
 
-![Screenshot (35)](https://user-images.githubusercontent.com/46936323/56506852-4b2a8900-653d-11e9-826d-8090a6956a8a.png)

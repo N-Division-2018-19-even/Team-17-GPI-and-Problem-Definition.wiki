@@ -1,10 +1,12 @@
-## Subsystem name:
+## Subsystem name: Obstacles
 #
 # Fabrication
 
 * We choose wooden plywood of 65 cm x 75 cm as of base of our pinball game machine.
 
-* And we kept 2 DC motor of 60 rpm by making hole to plywood.
+* And we kept 2 DC motor of 60 rpm by making hole in plywood.
+
+* We placed 1 DC motor of 200 rpm by making a hole in plywood.
 
 * Which is kept for continuous rotation while game machine is ON.
 
@@ -16,9 +18,11 @@
 
 * And 2 of 10 mm acrylic sheet is placed on DC motor to hit the ball when it is rotating.
 
+* 1 Nylon pipe of 6mm is placed on 200 rpm motor to hit ball when it is rotating.
+
 # Interaction detail accepts
 
-* As we fixed 2 DC motor it start when the game machine is in ON state and it is used to hit the ball when ever it goes near to rotating shafts and it i not controlled by any Bluetooth or anything
+* As we fixed 3 DC motor it start when the game machine is in ON state and it is used to hit the ball when ever it goes near to rotating shafts and it is not controlled by any Bluetooth or anything
 
 #NO PROGRAM IS USED  
   

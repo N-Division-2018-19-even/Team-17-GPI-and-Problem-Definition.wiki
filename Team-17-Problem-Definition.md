@@ -22,7 +22,7 @@ Case study
 |10.should the machine give any notification?|                  |It should notify start,play,end of gameplay|      
 |11.when you flip it, should the machine replicate it?|Establish functions|Yes, It should replicate at a quick speed|
 |12.should it display the score of player?|                    |Yes|
-|13.Should it ?|                | Yes|
+|13.Should it have a launching mechanism ?|                | Yes|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 
@@ -80,7 +80,7 @@ Based on the information gathered through interaction with client, initial surve
 4 .Machine should have atleast 3 level. 
 
 ## Problem definition version 1.2: 
-### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000 rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be 3 ft by 3 ft,for making it more enjoyable there must be atleast 3 levels. The machine must be affordable.   
+### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000 rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be 3 ft by 3 ft,for making it more enjoyable there must be atleast 3 levels. The machine must be affordable.
 1.4 Establish functions 
 
 1 . When the user flip the machine should replicate it in the game.
@@ -89,8 +89,8 @@ Based on the information gathered through interaction with client, initial surve
 
 3 .It should display game play duration.
 
-4 . It should store the user's game play records. 
+4 . It should have a shooting mechanism. 
 
 ## Problem definition version 1.3: 
 
-### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000 rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be 3ft by 3 ft,for making it more enjoyable there must be atleast 3 levels.The machine must be partly gesture based to make it more user friendly ,it must be able to notify the start ,play and end of the play, the play duration must be displayed . It should store the user's play records.The machine must be affordable.  
+### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000 rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be 3ft by 3 ft,for making it more enjoyable there must be atleast 3 levels and have a l.The machine must be partly gesture based to make it more user friendly ,it must be able to notify the start ,play and end of the play, the play duration must be displayed.The machine must be affordable and have a shooting mechanism.  

@@ -15,14 +15,14 @@ Case study
 |5. On a scale of 1-10 how entertaining should the machine be?|                 |8-10|
 |                                                         |
 |6. should it run on power supply or battery ?|               |Power supply|              
-|7.what should be the maximum weight of the machine?| Identify constraints|less than 800 gram|
+|7.what should be the maximum weight of the machine?| Identify constraints|less than 2 kilograms|
 |8.What should be the size?|               ||
 |9.how many level should the game have?|              |at least 3 levels| 
 |                                                         |
 |10.should the machine give any notification?|                  |It should notify start,play,end of gameplay|      
 |11.when you flip it, should the machine replicate it?|Establish functions|Yes, It should replicate at a quick speed|
-|12.should it display the game play duration?|                    |Yes|
-|13.Should it  store user's record?|                | Yes|
+|12.should it display the score of player?|                    |Yes|
+|13.Should it ?|                | Yes|
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements
 

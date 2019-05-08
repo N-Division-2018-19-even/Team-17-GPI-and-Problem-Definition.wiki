@@ -75,12 +75,12 @@ Based on the information gathered through interaction with client, initial surve
 
 2 . The sensitivity of the responses of the controller should be high with respect to user's interaction.
 
-3 . Machine should not occupy more than 2 ft x 1 ft/2 ft x 2 ft. 
+3 . Machine should not occupy more than 3 ft by 3ft. 
 
 4 .Machine should have atleast 3 level. 
 
 ## Problem definition version 1.2: 
-### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000 rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be 2 ft x 1 ft/2 ft x 2 ft,for making it more enjoyable there must be atleast 3 levels. The machine must be affordable.   
+### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000 rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be 3 ft by 3 ft,for making it more enjoyable there must be atleast 3 levels. The machine must be affordable.   
 1.4 Establish functions 
 
 1 . When the user flip the machine should replicate it in the game.
@@ -93,4 +93,4 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Problem definition version 1.3: 
 
-### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000 rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be 2 ft x 1 ft/2 ft x 2 ft ,for making it more enjoyable there must be atleast 3 levels.The machine must be partly gesture based to make it more user friendly ,it must be able to notify the start ,play and end of the play, the play duration must be displayed . It should store the user's play records.The machine must be affordable.  
+### Design a game machine which is compact, durable ,must be entertaining to user and the mode of use has to be easy so as that even children can use and must be attractive enough to attract users. The machine has be built in less than 5000 rupees ,the sensitivity to response of the controller must be high with respect to user ,the size of the machine has to be 3ft by 3 ft,for making it more enjoyable there must be atleast 3 levels.The machine must be partly gesture based to make it more user friendly ,it must be able to notify the start ,play and end of the play, the play duration must be displayed . It should store the user's play records.The machine must be affordable.  
